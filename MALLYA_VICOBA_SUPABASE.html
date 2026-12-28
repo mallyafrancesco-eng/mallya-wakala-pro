@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MALLYA VICOBA</title>
+<style>
+:root{--blue:#155eef;--blue2:#0b45c5;--ink:#182230;--muted:#667085;--line:#e4e7ec;--bg:#f5f7fb;--white:#fff;--green:#039855;--red:#d92d20;--shadow:0 8px 24px rgba(16,24,40,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:250px;background:#101f43;color:#fff;padding:22px 15px;display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:11px;padding:3px 10px 25px}.brand-mark{height:39px;width:39px;border-radius:12px;background:#fff;color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:18px}.brand strong{display:block;font-size:17px;letter-spacing:.3px}.brand small{color:#aab8d5;font-size:11px}.nav-label{font-size:10px;color:#8293b8;letter-spacing:1.2px;padding:12px 12px 7px}.nav button{width:100%;border:0;background:transparent;color:#c8d2e5;text-align:left;padding:11px 12px;border-radius:9px;margin:2px 0;display:flex;gap:12px;align-items:center;font-size:13px}.nav button:hover,.nav button.active{background:#203b70;color:#fff}.nav .ico{width:18px;text-align:center;font-size:16px}.side-bottom{margin-top:auto;border-top:1px solid #2b3d60;padding:16px 10px 4px;color:#aab8d5;font-size:11px}.main{margin-left:250px;min-height:100vh}.topbar{height:70px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;position:sticky;top:0;z-index:3}.top-left{display:flex;align-items:center;gap:12px}.menu-btn{display:none;border:0;background:#eef4ff;border-radius:8px;padding:8px}.crumb{color:var(--muted);font-size:13px}.profile{display:flex;align-items:center;gap:10px;font-size:13px}.avatar{width:34px;height:34px;background:#e8efff;color:var(--blue);border-radius:50%;display:grid;place-items:center;font-weight:800}.content{padding:28px 30px 45px;max-width:1500px;margin:auto}.page-head{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin-bottom:22px}.page-head h1{font-size:25px;margin:0 0 5px}.sub{color:var(--muted);font-size:13px}.btn{border:0;border-radius:8px;background:var(--blue);color:#fff;padding:10px 15px;font-weight:650;font-size:13px;box-shadow:0 2px 5px #155eef22}.btn:hover{background:var(--blue2)}.btn.light{background:#eef4ff;color:var(--blue);box-shadow:none}.btn.outline{background:#fff;color:#344054;border:1px solid var(--line);box-shadow:none}.btn.danger{background:#fff0ee;color:var(--red);box-shadow:none}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:19px}.stat,.panel,.form-card{background:#fff;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}.stat{padding:17px}.stat-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.stat-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#eef4ff;color:var(--blue);font-size:17px}.stat-value{font-size:24px;font-weight:800;margin:12px 0 3px;letter-spacing:-.5px}.stat-note{font-size:11px;color:var(--muted)}.dashboard-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}.panel{padding:19px;margin-bottom:16px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}.panel h3{font-size:15px;margin:0}.panel-head small{color:var(--muted)}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.quick{border:1px solid var(--line);background:#fff;border-radius:10px;padding:14px 10px;text-align:left;color:var(--ink)}.quick:hover{border-color:#9bbcff;background:#f8faff}.quick b{display:block;font-size:13px;margin-top:7px}.quick span{font-size:19px;color:var(--blue)}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:600px}th{text-align:left;color:#667085;font-size:11px;font-weight:650;background:#f9fafb;padding:11px 12px}td{padding:12px;border-top:1px solid #eef0f3;font-size:12px}tr:hover td{background:#fcfcfd}.pill{display:inline-block;padding:4px 8px;border-radius:20px;background:#ecfdf3;color:#027a48;font-size:10px;font-weight:700}.pill.gray{background:#f2f4f7;color:#475467}.pill.blue{background:#eef4ff;color:#175cd3}.empty{padding:35px;text-align:center;color:var(--muted);font-size:13px}.section{display:none}.section.active{display:block}.toolbar{display:flex;gap:10px;align-items:center;margin-bottom:15px;flex-wrap:wrap}.search{max-width:300px;flex:1}.field, input,select,textarea{width:100%;border:1px solid #d0d5dd;border-radius:8px;padding:10px 11px;background:#fff;color:var(--ink);outline:none;font-size:13px}.field:focus,input:focus,select:focus,textarea:focus{border-color:#84adff;box-shadow:0 0 0 3px #155eef18}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.form-group label{display:block;font-size:12px;font-weight:650;margin-bottom:6px}.form-group.full{grid-column:1/-1}.hint{font-size:11px;color:var(--muted);margin-top:5px}.form-actions{display:flex;gap:9px;justify-content:flex-end;margin-top:17px}.hidden{display:none!important}.notice{border:1px solid #fedf89;background:#fffaeb;color:#93370d;border-radius:9px;padding:12px 14px;font-size:12px;margin-bottom:16px}.success-note{color:var(--green);font-size:12px}.report-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.bar-row{display:grid;grid-template-columns:95px 1fr 100px;gap:10px;align-items:center;font-size:11px;margin:13px 0}.bar{height:8px;background:#eef2f6;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);border-radius:9px}.footer{text-align:center;color:#98a2b3;font-size:11px;padding:22px}.mobile-overlay{display:none}
+@media(max-width:1050px){.stats{grid-template-columns:repeat(2,1fr)}.dashboard-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.sidebar{transform:translateX(-100%);transition:.2s;width:265px}.sidebar.open{transform:translateX(0)}.mobile-overlay.show{display:block;position:fixed;inset:0;background:#10182866;z-index:4}.main{margin-left:0}.topbar{height:62px;padding:0 15px}.menu-btn{display:block}.content{padding:21px 14px 35px}.page-head h1{font-size:21px}.stats{gap:9px}.stat{padding:13px}.stat-value{font-size:19px}.stat-top{font-size:10px}.stat-icon{width:29px;height:29px}.quick-grid{grid-template-columns:repeat(2,1fr)}.form-grid,.report-grid{grid-template-columns:1fr}.page-head{align-items:center}.profile .profile-name{display:none}}
+</style>
+</head>
+<body>
+
+<div id="authGate" style="position:fixed;inset:0;z-index:20;background:#f5f7fb;display:grid;place-items:center;padding:18px">
+ <div style="width:min(460px,100%);background:#fff;border:1px solid #e4e7ec;border-radius:16px;padding:25px;box-shadow:0 12px 35px #10182818">
+  <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px"><div style="height:42px;width:42px;border-radius:12px;background:#155eef;color:white;display:grid;place-items:center;font-weight:900;font-size:20px">M</div><div><b style="font-size:19px">MALLYA VICOBA</b><div style="font-size:12px;color:#667085">Mfumo wa usimamizi wa vikundi</div></div></div>
+  <div id="authForms">
+   <h2 style="margin:0 0 6px;font-size:21px">Ingia au sajili kikundi</h2><p style="color:#667085;font-size:13px">Kila kikundi kinatumia akaunti yake ya msimamizi.</p>
+   <label style="display:block;font-size:12px;font-weight:650;margin:12px 0 5px">Barua pepe</label><input id="authEmail" type="email" autocomplete="email" placeholder="mfano@email.com">
+   <label style="display:block;font-size:12px;font-weight:650;margin:12px 0 5px">Nenosiri</label><input id="authPassword" type="password" autocomplete="current-password" placeholder="Angalau herufi 8">
+   <div style="display:flex;gap:9px;margin-top:17px;flex-wrap:wrap"><button class="btn" id="loginBtn">Ingia</button><button class="btn light" id="signupBtn">Fungua akaunti mpya</button></div>
+  </div>
+  <div id="groupSetup" class="hidden"><h2 style="margin:0 0 6px;font-size:21px">Sajili kikundi chako</h2><p style="color:#667085;font-size:13px">Akaunti hii itakuwa msimamizi wa kikundi hiki.</p><label style="display:block;font-size:12px;font-weight:650;margin:12px 0 5px">Jina la kikundi</label><input id="newGroupName" placeholder="Jina la kikundi"><button class="btn" id="createGroupBtn" style="margin-top:16px">Unda kikundi na endelea</button><button class="btn outline" id="logoutSetupBtn" style="margin-top:16px">Toka</button></div>
+  <div id="authMessage" style="font-size:12px;margin-top:15px;color:#667085"></div>
+ </div>
+</div>
+
+<div class="app" id="mainApp" style="display:none">
+<aside class="sidebar" id="sidebar">
+ <div class="brand"><div class="brand-mark">M</div><div><strong>MALLYA VICOBA</strong><small>USIMAMIZI WA VIKUNDI</small></div></div>
+ <div class="nav-label">MENYU KUU</div>
+ <nav class="nav" id="nav">
+  <button class="active" data-page="dashboard"><span class="ico">▦</span>Dashibodi</button>
+  <button data-page="members"><span class="ico">♙</span>Wanachama</button>
+  <button data-page="shares"><span class="ico">◈</span>Hisa</button>
+  <button data-page="other"><span class="ico">＋</span>Michango mingineyo</button>
+  <button data-page="loans"><span class="ico">▤</span>Mikopo</button>
+  <button data-page="repayments"><span class="ico">↻</span>Marejesho</button>
+  <button data-page="social"><span class="ico">♡</span>Mfuko wa jamii</button>
+  <button data-page="fines"><span class="ico">!</span>Faini</button>
+  <button data-page="expenses"><span class="ico">↗</span>Matumizi</button>
+  <button data-page="meetings"><span class="ico">▣</span>Vikao</button>
+  <button data-page="profit"><span class="ico">％</span>Mgao wa faida</button>
+  <button data-page="reports"><span class="ico">▥</span>Ripoti</button>
+ </nav>
+ <div class="nav-label">MFUMO</div><nav class="nav"><button data-page="settings"><span class="ico">⚙</span>Mipangilio</button></nav>
+ <div class="side-bottom">MALLYA VICOBA · Toleo 1.0.0<br>© Haki zote zimehifadhiwa</div>
+</aside>
+<div class="mobile-overlay" id="overlay"></div>
+<main class="main">
+<header class="topbar"><div class="top-left"><button class="menu-btn" id="menuBtn">☰</button><span class="crumb">MALLYA VICOBA <span style="color:#c0c5ce">/</span> <b id="crumb">Dashibodi</b></span></div><div class="profile"><div class="avatar">A</div><div class="profile-name"><b id="groupLabel">Kikundi Changu</b><br><small style="color:#98a2b3">Msimamizi wa kikundi</small></div></div></header>
+<div class="content">
+<section class="section active" id="page-dashboard">
+ <div class="page-head"><div><h1>Dashibodi</h1><div class="sub">Muhtasari wa shughuli na mwenendo wa kikundi chako.</div></div><button class="btn" onclick="openPage('meetings')">＋ Kikao kipya</button></div>
+ <div class="notice">Huu ni mfano wa mfumo unaofanya kazi kwenye kifaa hiki. Data bado haijaunganishwa na Supabase; usiutumie kama daftari rasmi la fedha kabla ya kuunganisha database.</div>
+ <div class="stats">
+  <div class="stat"><div class="stat-top">Jumla ya wanachama <span class="stat-icon">♙</span></div><div class="stat-value" id="statMembers">0</div><div class="stat-note">Wanachama waliosajiliwa</div></div>
+  <div class="stat"><div class="stat-top">Jumla ya hisa <span class="stat-icon">◈</span></div><div class="stat-value" id="statShares">TSh 0</div><div class="stat-note">Michango ya hisa iliyorekodiwa</div></div>
+  <div class="stat"><div class="stat-top">Michango mingineyo <span class="stat-icon">＋</span></div><div class="stat-value" id="statOther">TSh 0</div><div class="stat-note">Michango mingine iliyokusanywa</div></div>
+  <div class="stat"><div class="stat-top">Matumizi <span class="stat-icon">↗</span></div><div class="stat-value" id="statExpenses">TSh 0</div><div class="stat-note">Jumla ya matumizi yaliyorekodiwa</div></div>
+  <div class="stat"><div class="stat-top">Mikopo iliyotolewa <span class="stat-icon">▤</span></div><div class="stat-value" id="statLoans">TSh 0</div><div class="stat-note">Jumla ya mikopo</div></div>
+  <div class="stat"><div class="stat-top">Marejesho <span class="stat-icon">↻</span></div><div class="stat-value" id="statRepay">TSh 0</div><div class="stat-note">Jumla ya marejesho</div></div>
+  <div class="stat"><div class="stat-top">Mfuko wa jamii <span class="stat-icon">♡</span></div><div class="stat-value" id="statSocial">TSh 0</div><div class="stat-note">Michango ya mfuko wa jamii</div></div>
+  <div class="stat"><div class="stat-top">Faini <span class="stat-icon">!</span></div><div class="stat-value" id="statFines">TSh 0</div><div class="stat-note">Faini zilizorekodiwa</div></div>
+ </div>
+ <div class="dashboard-grid">
+  <div class="panel"><div class="panel-head"><h3>Shughuli za hivi karibuni</h3><small>Rekodi mpya</small></div><div class="table-wrap"><table><thead><tr><th>TAREHE</th><th>AINA</th><th>MAELEZO</th><th>KIASI</th></tr></thead><tbody id="recentRows"></tbody></table></div></div>
+  <div class="panel"><div class="panel-head"><h3>Vitendo vya haraka</h3><small>Ongeza rekodi</small></div><div class="quick-grid">
+   <button class="quick" onclick="openPage('members')"><span>♙</span><b>Sajili mwanachama</b></button>
+   <button class="quick" onclick="openPage('shares')"><span>◈</span><b>Rekodi hisa</b></button>
+   <button class="quick" onclick="openPage('other')"><span>＋</span><b>Mchango mwingine</b></button>
+   <button class="quick" onclick="openPage('expenses')"><span>↗</span><b>Rekodi matumizi</b></button>
+   <button class="quick" onclick="openPage('meetings')"><span>▣</span><b>Fungua kikao</b></button>
+   <button class="quick" onclick="openPage('loans')"><span>▤</span><b>Rekodi mkopo</b></button>
+  </div></div>
+ </div>
+</section>
+<section class="section" id="page-members">
+ <div class="page-head"><div><h1>Wanachama</h1><div class="sub">Sajili na simamia taarifa za wanachama wa kikundi.</div></div><button class="btn" onclick="showForm('memberForm')">＋ Sajili mwanachama</button></div>
+ <div class="form-card panel hidden" id="memberForm"><div class="panel-head"><h3>Usajili wa mwanachama</h3><button class="btn outline" onclick="hideForm('memberForm')">Funga</button></div><form id="memberFormEl" class="form-grid"><div class="form-group"><label>Namba ya mwanachama *</label><input name="no" required placeholder="Mfano: MV001"></div><div class="form-group"><label>Jina kamili *</label><input name="name" required placeholder="Jina la mwanachama"></div><div class="form-group"><label>Namba ya simu</label><input name="phone" placeholder="07XXXXXXXX"></div><div class="form-group"><label>Jinsia</label><select name="gender"><option value="">Chagua</option><option>Mwanaume</option><option>Mwanamke</option></select></div><div class="form-group"><label>Tarehe ya kujiunga</label><input type="date" name="date"></div><div class="form-actions form-group full"><button type="button" class="btn outline" onclick="hideForm('memberForm')">Ghairi</button><button class="btn">Hifadhi mwanachama</button></div></form></div>
+ <div class="panel"><div class="toolbar"><input class="search" id="memberSearch" placeholder="Tafuta jina au namba..."></div><div class="table-wrap"><table><thead><tr><th>NAMBA</th><th>JINA KAMILI</th><th>SIMU</th><th>JINSIA</th><th>TAREHE YA KUJIUNGA</th><th>HALI</th></tr></thead><tbody id="memberRows"></tbody></table></div></div>
+</section>
+<section class="section" id="page-shares">
+ <div class="page-head"><div><h1>Hisa</h1><div class="sub">Rekodi mchango halisi wa hisa wa kila mwanachama kwa kila kikao.</div></div><button class="btn" onclick="showForm('shareForm')">＋ Rekodi hisa</button></div>
+ <div class="notice">Kila mchango wa hisa kwa kikao kimoja lazima uwe kati ya <b>TSh 5,000 hadi TSh 500,000</b>. Hakuna bei maalumu ya hisa moja.</div>
+ <div class="panel hidden" id="shareForm"><div class="panel-head"><h3>Rekodi mchango wa hisa</h3><button class="btn outline" onclick="hideForm('shareForm')">Funga</button></div><form id="shareFormEl" class="form-grid"><div class="form-group"><label>Mwanachama *</label><select name="member" class="member-options" required></select></div><div class="form-group"><label>Kikao *</label><select name="meeting" class="meeting-options" required></select></div><div class="form-group"><label>Kiasi cha hisa (TSh) *</label><input type="number" name="amount" min="5000" max="500000" step="1" required placeholder="5000 - 500000"><div class="hint">Kiwango cha chini 5,000; cha juu 500,000 kwa kikao.</div></div><div class="form-group"><label>Tarehe *</label><input type="date" name="date" required></div><div class="form-group full"><label>Maelezo (si lazima)</label><input name="notes" placeholder="Maelezo ya ziada"></div><div class="form-actions form-group full"><button type="button" class="btn outline" onclick="hideForm('shareForm')">Ghairi</button><button class="btn">Hifadhi hisa</button></div></form></div>
+ <div class="panel"><div class="table-wrap"><table><thead><tr><th>TAREHE</th><th>MWANACHAMA</th><th>KIKAO</th><th>KIASI</th><th>MAELEZO</th></tr></thead><tbody id="shareRows"></tbody></table></div></div>
+</section>
+<section class="section" id="page-other">
+ <div class="page-head"><div><h1>Michango mingineyo</h1><div class="sub">Rekodi michango tofauti na hisa za kawaida.</div></div><button class="btn" onclick="showForm('otherForm')">＋ Rekodi mchango</button></div>
+ <div class="panel hidden" id="otherForm"><div class="panel-head"><h3>Mchango mwingine</h3><button class="btn outline" onclick="hideForm('otherForm')">Funga</button></div><form id="otherFormEl" class="form-grid"><div class="form-group"><label>Aina / Maelezo *</label><input name="description" required placeholder="Mfano: Mchango wa shughuli"></div><div class="form-group"><label>Mwanachama (si lazima)</label><select name="member" class="member-options"><option value="">Mchango wa kikundi</option></select></div><div class="form-group"><label>Kiasi (TSh) *</label><input type="number" name="amount" min="1" required></div><div class="form-group"><label>Tarehe *</label><input type="date" name="date" required></div><div class="form-actions form-group full"><button type="button" class="btn outline" onclick="hideForm('otherForm')">Ghairi</button><button class="btn">Hifadhi mchango</button></div></form></div>
+ <div class="panel"><div class="table-wrap"><table><thead><tr><th>TAREHE</th><th>AINA YA MCHANGO</th><th>MWANACHAMA</th><th>KIASI</th></tr></thead><tbody id="otherRows"></tbody></table></div></div>
+</section>
+<section class="section" id="page-expenses">
+ <div class="page-head"><div><h1>Matumizi</h1><div class="sub">Rekodi fedha zilizotumika na kikundi.</div></div><button class="btn" onclick="showForm('expenseForm')">＋ Rekodi matumizi</button></div>
+ <div class="panel hidden" id="expenseForm"><div class="panel-head"><h3>Rekodi matumizi</h3><button class="btn outline" onclick="hideForm('expenseForm')">Funga</button></div><form id="expenseFormEl" class="form-grid"><div class="form-group"><label>Maelezo ya matumizi *</label><input name="description" required placeholder="Mfano: Kodi ya ukumbi"></div><div class="form-group"><label>Kategoria</label><select name="category"><option>Uendeshaji</option><option>Usafiri</option><option>Vifaa</option><option>Msaada wa jamii</option><option>Nyingine</option></select></div><div class="form-group"><label>Kiasi (TSh) *</label><input type="number" name="amount" min="1" required></div><div class="form-group"><label>Tarehe *</label><input type="date" name="date" required></div><div class="form-group full"><label>Maelezo ya ziada</label><textarea name="notes" rows="2"></textarea></div><div class="form-actions form-group full"><button type="button" class="btn outline" onclick="hideForm('expenseForm')">Ghairi</button><button class="btn">Hifadhi matumizi</button></div></form></div>
+ <div class="panel"><div class="table-wrap"><table><thead><tr><th>TAREHE</th><th>MAELEZO</th><th>KATEGORIA</th><th>KIASI</th></tr></thead><tbody id="expenseRows"></tbody></table></div></div>
+</section>
+<section class="section" id="page-meetings">
+ <div class="page-head"><div><h1>Vikao</h1><div class="sub">Ratiba na historia ya vikao vya kila wiki.</div></div><button class="btn" onclick="showForm('meetingForm')">＋ Fungua kikao</button></div>
+ <div class="panel hidden" id="meetingForm"><div class="panel-head"><h3>Kikao kipya</h3><button class="btn outline" onclick="hideForm('meetingForm')">Funga</button></div><form id="meetingFormEl" class="form-grid"><div class="form-group"><label>Tarehe ya kikao *</label><input type="date" name="date" required></div><div class="form-group"><label>Namba ya kikao</label><input type="number" name="number" min="1" placeholder="Mfano: 1"></div><div class="form-group full"><label>Maelezo</label><input name="notes" placeholder="Maelezo ya kikao"></div><div class="form-actions form-group full"><button type="button" class="btn outline" onclick="hideForm('meetingForm')">Ghairi</button><button class="btn">Hifadhi kikao</button></div></form></div>
+ <div class="panel"><div class="table-wrap"><table><thead><tr><th>NA. KIKAO</th><th>TAREHE</th><th>MAELEZO</th><th>HALI</th></tr></thead><tbody id="meetingRows"></tbody></table></div></div>
+</section>
+<section class="section" id="page-loans"><div class="page-head"><div><h1>Mikopo</h1><div class="sub">Usimamizi wa maombi na mikopo ya wanachama.</div></div></div><div class="notice">Sehemu hii itakamilishwa baada ya kuthibitisha kanuni za riba za kikundi. Hatutaweka riba ya kubahatisha.</div><div class="panel empty">Moduli ya mikopo itaunganishwa katika hatua inayofuata.</div></section>
+<section class="section" id="page-repayments"><div class="page-head"><div><h1>Marejesho</h1><div class="sub">Ufuatiliaji wa malipo ya mikopo.</div></div></div><div class="panel empty">Moduli ya marejesho itaunganishwa pamoja na mfumo wa mikopo.</div></section>
+<section class="section" id="page-social"><div class="page-head"><div><h1>Mfuko wa jamii</h1><div class="sub">Michango na matumizi ya mfuko wa kusaidiana.</div></div></div><div class="panel empty">Moduli ya mfuko wa jamii itaongezwa katika hatua inayofuata.</div></section>
+<section class="section" id="page-fines"><div class="page-head"><div><h1>Faini</h1><div class="sub">Rekodi na fuatilia faini za wanachama.</div></div></div><div class="panel empty">Moduli ya faini itaongezwa katika hatua inayofuata.</div></section>
+<section class="section" id="page-profit"><div class="page-head"><div><h1>Mgao wa faida</h1><div class="sub">Mgao wa faida kwa uwiano wa michango ya hisa.</div></div></div><div class="notice">Kanuni iliyochaguliwa: mgao wa faida ni sawia na jumla ya michango ya hisa inayostahili ya kila mwanachama ndani ya mzunguko. Kabla ya kuhesabu mgao halisi, tutathibitisha kama muda wa kuchangia una athari.</div><div class="panel empty">Hesabu ya mgao itafunguliwa baada ya kuweka mzunguko wa kikundi na kanuni za faida.</div></section>
+<section class="section" id="page-reports"><div class="page-head"><div><h1>Ripoti</h1><div class="sub">Muhtasari wa fedha za kikundi.</div></div><button class="btn outline" onclick="window.print()">Chapisha ripoti</button></div><div class="report-grid"><div class="panel"><h3>Muhtasari wa mapato</h3><div id="incomeReport"></div></div><div class="panel"><h3>Muhtasari wa matumizi</h3><div id="expenseReport"></div></div></div></section>
+<section class="section" id="page-settings"><div class="page-head"><div><h1>Mipangilio</h1><div class="sub">Taarifa za kikundi na muonekano wa mfumo.</div></div></div><div class="panel"><form id="settingsForm" class="form-grid"><div class="form-group"><label>Jina la kikundi</label><input name="group" id="groupInput" placeholder="Kikundi Changu"></div><div class="form-group"><label>Jina la msimamizi</label><input name="admin" placeholder="Msimamizi"></div><div class="form-group"><label>Mzunguko wa vikao</label><select><option>Kila wiki</option><option>Kila baada ya wiki mbili</option><option>Kila mwezi</option></select></div><div class="form-group"><label>Sarafu</label><input value="Tanzanian Shilling (TSh)" disabled></div><div class="form-actions form-group full"><button class="btn">Hifadhi mipangilio</button></div></form></div><div class="panel"><h3>Hifadhi ya kifaa hiki</h3><p class="sub">Rekodi za majaribio zinahifadhiwa kwenye kivinjari hiki pekee.</p><button class="btn danger" onclick="clearData()">Futa data za majaribio</button></div></section>
+<div class="footer">MALLYA VICOBA · © Haki zote zimehifadhiwa · Toleo 1.0.0</div>
+</div></main></div>
+<script>
+const KEY='mallya_vicoba_demo_v1';
+let db=JSON.parse(localStorage.getItem(KEY)||'{"members":[],"meetings":[],"shares":[],"other":[],"expenses":[]}');
+const money=n=>'TSh '+Number(n||0).toLocaleString('en-TZ');
+const today=()=>new Date().toISOString().slice(0,10);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function save(){localStorage.setItem(KEY,JSON.stringify(db));render()}
+function openPage(p){document.querySelectorAll('.section').forEach(x=>x.classList.remove('active'));document.getElementById('page-'+p).classList.add('active');document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===p));document.getElementById('crumb').textContent=document.querySelector('[data-page="'+p+'"]')?.textContent.trim()||p;document.getElementById('sidebar').classList.remove('open');document.getElementById('overlay').classList.remove('show');render()}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>openPage(b.dataset.page)));
+document.getElementById('menuBtn').onclick=()=>{document.getElementById('sidebar').classList.add('open');document.getElementById('overlay').classList.add('show')};
+document.getElementById('overlay').onclick=()=>{document.getElementById('sidebar').classList.remove('open');document.getElementById('overlay').classList.remove('show')};
+function showForm(id){document.getElementById(id).classList.remove('hidden');document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'})}
+function hideForm(id){document.getElementById(id).classList.add('hidden')}
+function memberName(id){return db.members.find(m=>m.id===id)?.name||'—'}
+function fillOptions(){document.querySelectorAll('.member-options').forEach(s=>{let first=s.querySelector('option[value=""]')?.outerHTML||'<option value="">Chagua mwanachama</option>';s.innerHTML=first+db.members.map(m=>`<option value="${m.id}">${esc(m.no)} · ${esc(m.name)}</option>`).join('')});document.querySelectorAll('.meeting-options').forEach(s=>s.innerHTML='<option value="">Chagua kikao</option>'+db.meetings.map(m=>`<option value="${m.id}">Kikao ${m.number||''} · ${m.date}</option>`).join(''))}
+function emptyRow(cols,msg='Hakuna rekodi bado.'){return `<tr><td colspan="${cols}" class="empty">${msg}</td></tr>`}
+function render(){
+ fillOptions();
+ document.getElementById('statMembers').textContent=db.members.length;
+ document.getElementById('statShares').textContent=money(db.shares.reduce((a,x)=>a+x.amount,0));
+ document.getElementById('statOther').textContent=money(db.other.reduce((a,x)=>a+x.amount,0));
+ document.getElementById('statExpenses').textContent=money(db.expenses.reduce((a,x)=>a+x.amount,0));
+ ['Loans','Repay','Social','Fines'].forEach(k=>document.getElementById('stat'+k).textContent=money(0));
+ document.getElementById('memberRows').innerHTML=db.members.length?db.members.map(m=>`<tr><td>${esc(m.no)}</td><td><b>${esc(m.name)}</b></td><td>${esc(m.phone||'—')}</td><td>${esc(m.gender||'—')}</td><td>${esc(m.date||'—')}</td><td><span class="pill">Hai</span></td></tr>`).join(''):emptyRow(6);
+ document.getElementById('shareRows').innerHTML=db.shares.length?db.shares.slice().reverse().map(x=>`<tr><td>${x.date}</td><td>${esc(memberName(x.member))}</td><td>${esc(db.meetings.find(m=>m.id===x.meeting)?.number||'—')}</td><td><b>${money(x.amount)}</b></td><td>${esc(x.notes||'—')}</td></tr>`).join(''):emptyRow(5);
+ document.getElementById('otherRows').innerHTML=db.other.length?db.other.slice().reverse().map(x=>`<tr><td>${x.date}</td><td>${esc(x.description)}</td><td>${esc(memberName(x.member)||'Kikundi')}</td><td><b>${money(x.amount)}</b></td></tr>`).join(''):emptyRow(4);
+ document.getElementById('expenseRows').innerHTML=db.expenses.length?db.expenses.slice().reverse().map(x=>`<tr><td>${x.date}</td><td>${esc(x.description)}</td><td>${esc(x.category)}</td><td><b>${money(x.amount)}</b></td></tr>`).join(''):emptyRow(4);
+ document.getElementById('meetingRows').innerHTML=db.meetings.length?db.meetings.slice().reverse().map(x=>`<tr><td>${esc(x.number||'—')}</td><td>${x.date}</td><td>${esc(x.notes||'—')}</td><td><span class="pill blue">Imefunguliwa</span></td></tr>`).join(''):emptyRow(4);
+ let recent=[...db.shares.map(x=>({date:x.date,type:'Hisa',desc:memberName(x.member),amount:x.amount})),...db.other.map(x=>({date:x.date,type:'Mchango mwingine',desc:x.description,amount:x.amount})),...db.expenses.map(x=>({date:x.date,type:'Matumizi',desc:x.description,amount:-x.amount}))].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,7);
+ document.getElementById('recentRows').innerHTML=recent.length?recent.map(x=>`<tr><td>${x.date}</td><td>${esc(x.type)}</td><td>${esc(x.desc)}</td><td style="color:${x.amount<0?'#d92d20':'#039855'}">${money(Math.abs(x.amount))}</td></tr>`).join(''):emptyRow(4,'Bado hakuna shughuli zilizorekodiwa.');
+ document.getElementById('incomeReport').innerHTML=`<div class="bar-row"><span>Hisa</span><div class="bar"><i style="width:${Math.min(100,db.shares.reduce((a,x)=>a+x.amount,0)/Math.max(1,db.shares.reduce((a,x)=>a+x.amount,0)+db.other.reduce((a,x)=>a+x.amount,0))*100)}%"></i></div><b>${money(db.shares.reduce((a,x)=>a+x.amount,0))}</b></div><div class="bar-row"><span>Mingineyo</span><div class="bar"><i style="width:${Math.min(100,db.other.reduce((a,x)=>a+x.amount,0)/Math.max(1,db.shares.reduce((a,x)=>a+x.amount,0)+db.other.reduce((a,x)=>a+x.amount,0))*100)}%"></i></div><b>${money(db.other.reduce((a,x)=>a+x.amount,0))}</b></div>`;
+ document.getElementById('expenseReport').innerHTML=`<div class="bar-row"><span>Matumizi</span><div class="bar"><i style="width:${db.expenses.length?100:0}%"></i></div><b>${money(db.expenses.reduce((a,x)=>a+x.amount,0))}</b></div>`;
+}
+function formData(f){return Object.fromEntries(new FormData(f).entries())}
+document.getElementById('memberFormEl').onsubmit=e=>{e.preventDefault();let d=formData(e.target);if(db.members.some(m=>m.no.toLowerCase()===d.no.toLowerCase()))return alert('Namba hii ya mwanachama tayari ipo.');db.members.push({...d,id:crypto.randomUUID()});e.target.reset();hideForm('memberForm');save();alert('Mwanachama amesajiliwa.')};
+document.getElementById('meetingFormEl').onsubmit=e=>{e.preventDefault();let d=formData(e.target);if(db.meetings.some(m=>m.date===d.date))return alert('Kikao cha tarehe hii tayari kipo.');db.meetings.push({...d,id:crypto.randomUUID()});e.target.reset();hideForm('meetingForm');save();alert('Kikao kimehifadhiwa.')};
+document.getElementById('shareFormEl').onsubmit=e=>{e.preventDefault();let d=formData(e.target),a=Number(d.amount);if(a<5000||a>500000)return alert('Mchango wa hisa lazima uwe kati ya TSh 5,000 na TSh 500,000 kwa kikao.');if(!d.member||!d.meeting)return alert('Chagua mwanachama na kikao.');db.shares.push({...d,amount:a,id:crypto.randomUUID()});e.target.reset();hideForm('shareForm');save();alert('Mchango wa hisa umehifadhiwa.')};
+document.getElementById('otherFormEl').onsubmit=e=>{e.preventDefault();let d=formData(e.target);db.other.push({...d,amount:Number(d.amount),id:crypto.randomUUID()});e.target.reset();hideForm('otherForm');save();alert('Mchango umehifadhiwa.')};
+document.getElementById('expenseFormEl').onsubmit=e=>{e.preventDefault();let d=formData(e.target);db.expenses.push({...d,amount:Number(d.amount),id:crypto.randomUUID()});e.target.reset();hideForm('expenseForm');save();alert('Matumizi yamehifadhiwa.')};
+document.getElementById('memberSearch').addEventListener('input',e=>{let q=e.target.value.toLowerCase();document.querySelectorAll('#memberRows tr').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(q)?'':'none')});
+document.getElementById('settingsForm').onsubmit=e=>{e.preventDefault();let d=formData(e.target);if(d.group){document.getElementById('groupLabel').textContent=d.group;document.getElementById('groupInput').value=d.group;localStorage.setItem('mallya_group_name',d.group)}alert('Mipangilio imehifadhiwa kwenye kifaa hiki.')};
+function clearData(){if(confirm('Una uhakika unataka kufuta data zote za majaribio kwenye kifaa hiki?')){db={members:[],meetings:[],shares:[],other:[],expenses:[]};save();alert('Data za majaribio zimefutwa.')}}
+document.getElementById('groupLabel').textContent=localStorage.getItem('mallya_group_name')||'Kikundi Changu';document.getElementById('groupInput').value=localStorage.getItem('mallya_group_name')||'Kikundi Changu';
+document.querySelectorAll('input[type=date]').forEach(i=>{if(!i.value)i.value=today()});
+render();
+</script>
+
+<!-- Supabase connection: MALLYA VICOBA -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL = 'https://bfbmcbpicyiuymeloidq.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_scgK1MSMcgdFXZWDD7zSzQ_bqKeRV2q';
+const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+let currentUser = null, currentGroup = null, cloudReady = false;
+const authMsg = (m, bad=false) => { const el=document.getElementById('authMessage'); el.textContent=m; el.style.color=bad?'#b42318':'#667085'; };
+function gate(showGroup=false){
+ document.getElementById('authGate').style.display='grid';
+ document.getElementById('mainApp').style.display='none';
+ document.getElementById('authForms').classList.toggle('hidden',showGroup);
+ document.getElementById('groupSetup').classList.toggle('hidden',!showGroup);
+}
+function enterApp(){
+ document.getElementById('authGate').style.display='none';
+ document.getElementById('mainApp').style.display='block';
+ document.getElementById('groupLabel').textContent=currentGroup.name;
+ document.getElementById('groupInput').value=currentGroup.name;
+ document.querySelector('.notice').textContent='Imeunganishwa na Supabase. Rekodi zako zinahifadhiwa mtandaoni kwenye kikundi hiki.';
+}
+async function loadCloud(){
+ const [m, mt, sh, ot, ex] = await Promise.all([
+  sb.from('members').select('*').eq('group_id',currentGroup.id).order('created_at'),
+  sb.from('meetings').select('*').eq('group_id',currentGroup.id).order('meeting_date'),
+  sb.from('share_contributions').select('*').eq('group_id',currentGroup.id).order('created_at'),
+  sb.from('other_contributions').select('*').eq('group_id',currentGroup.id).order('created_at'),
+  sb.from('expenses').select('*').eq('group_id',currentGroup.id).order('created_at')
+ ]);
+ for (const r of [m,mt,sh,ot,ex]) if(r.error) throw r.error;
+ db.members=m.data.map(x=>({id:x.id,no:x.member_no||'',name:x.full_name,phone:x.phone||'',gender:'',date:x.joined_at}));
+ db.meetings=mt.data.map(x=>({id:x.id,date:x.meeting_date,number:x.meeting_name||'',notes:x.notes||''}));
+ db.shares=sh.data.map(x=>({id:x.id,member:x.member_id,meeting:x.meeting_id,amount:Number(x.amount),date:x.contribution_date,notes:x.notes||''}));
+ db.other=ot.data.map(x=>({id:x.id,description:x.contribution_name,member:x.member_id||'',amount:Number(x.amount),date:x.contribution_date}));
+ db.expenses=ex.data.map(x=>({id:x.id,description:x.expense_name,category:'',amount:Number(x.amount),date:x.expense_date}));
+ cloudReady=true; render();
+}
+async function checkSession(){
+ const {data:{session}}=await sb.auth.getSession();
+ if(!session){gate(false);return}
+ currentUser=session.user;
+ const {data:groups,error}=await sb.from('groups').select('id,name').eq('owner_user_id',currentUser.id).limit(1);
+ if(error){authMsg('Imeshindikana kusoma kikundi: '+error.message,true);gate(false);return}
+ if(!groups.length){gate(true);return}
+ currentGroup=groups[0];
+ try{await loadCloud();enterApp()}catch(e){authMsg('Tatizo kupakia taarifa: '+e.message,true);gate(false)}
+}
+document.getElementById('loginBtn').onclick=async()=>{
+ const email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value;
+ if(!email||!password)return authMsg('Jaza barua pepe na nenosiri.',true);
+ authMsg('Inaingia...');
+ const {error}=await sb.auth.signInWithPassword({email,password});
+ if(error)return authMsg(error.message,true);
+ await checkSession();
+};
+document.getElementById('signupBtn').onclick=async()=>{
+ const email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value;
+ if(!email||password.length<8)return authMsg('Weka barua pepe sahihi na nenosiri lenye angalau herufi 8.',true);
+ authMsg('Inatengeneza akaunti...');
+ const {data,error}=await sb.auth.signUp({email,password});
+ if(error)return authMsg(error.message,true);
+ if(!data.session){authMsg('Akaunti imetengenezwa. Thibitisha barua pepe yako, kisha rudi hapa uingie.');return}
+ currentUser=data.user; gate(true);
+};
+document.getElementById('createGroupBtn').onclick=async()=>{
+ const name=document.getElementById('newGroupName').value.trim();
+ if(!name)return authMsg('Andika jina la kikundi.',true);
+ authMsg('Inaunda kikundi...');
+ const {data,error}=await sb.from('groups').insert({name,owner_user_id:currentUser.id}).select('id,name').single();
+ if(error)return authMsg(error.message,true);
+ currentGroup=data; db={members:[],meetings:[],shares:[],other:[],expenses:[]}; render(); enterApp();
+};
+document.getElementById('logoutSetupBtn').onclick=async()=>{await sb.auth.signOut();currentUser=null;gate(false)};
+async function cloudInsert(table,record){
+ const payload={...record,group_id:currentGroup.id};
+ if(['share_contributions','other_contributions','expenses','repayments'].includes(table)) payload.created_by=currentUser.id;
+ const {error}=await sb.from(table).insert(payload);
+ if(error){alert('Haijahifadhiwa: '+error.message);return false}
+ return true;
+}
+// Badilisha uhifadhi wa fomu kuu kutoka localStorage kwenda Supabase.
+document.getElementById('memberFormEl').onsubmit=async e=>{
+ e.preventDefault();const d=formData(e.target);
+ if(db.members.some(m=>m.no.toLowerCase()===d.no.toLowerCase()))return alert('Namba hii ya mwanachama tayari ipo.');
+ const ok=await cloudInsert('members',{member_no:d.no,full_name:d.name,phone:d.phone||null,joined_at:d.date||today()});
+ if(ok){e.target.reset();hideForm('memberForm');await loadCloud();alert('Mwanachama amehifadhiwa mtandaoni.')}
+};
+document.getElementById('meetingFormEl').onsubmit=async e=>{
+ e.preventDefault();const d=formData(e.target);
+ const ok=await cloudInsert('meetings',{meeting_date:d.date,meeting_name:d.number||null,notes:d.notes||null});
+ if(ok){e.target.reset();hideForm('meetingForm');await loadCloud();alert('Kikao kimehifadhiwa mtandaoni.')}
+};
+document.getElementById('shareFormEl').onsubmit=async e=>{
+ e.preventDefault();const d=formData(e.target),a=Number(d.amount);
+ if(a<5000||a>500000)return alert('Hisa lazima iwe kati ya TSh 5,000 na TSh 500,000 kwa kikao.');
+ if(!d.member||!d.meeting)return alert('Chagua mwanachama na kikao.');
+ const ok=await cloudInsert('share_contributions',{member_id:d.member,meeting_id:d.meeting,amount:a,contribution_date:d.date||today(),notes:d.notes||null});
+ if(ok){e.target.reset();hideForm('shareForm');await loadCloud();alert('Hisa imehifadhiwa mtandaoni.')}
+};
+document.getElementById('otherFormEl').onsubmit=async e=>{
+ e.preventDefault();const d=formData(e.target);
+ const ok=await cloudInsert('other_contributions',{member_id:d.member||null,contribution_name:d.description,amount:Number(d.amount),contribution_date:d.date||today()});
+ if(ok){e.target.reset();hideForm('otherForm');await loadCloud();alert('Mchango umehifadhiwa mtandaoni.')}
+};
+document.getElementById('expenseFormEl').onsubmit=async e=>{
+ e.preventDefault();const d=formData(e.target);
+ const ok=await cloudInsert('expenses',{expense_name:d.description,amount:Number(d.amount),expense_date:d.date||today(),notes:d.category||null});
+ if(ok){e.target.reset();hideForm('expenseForm');await loadCloud();alert('Matumizi yamehifadhiwa mtandaoni.')}
+};
+document.getElementById('settingsForm').onsubmit=async e=>{
+ e.preventDefault();const name=document.getElementById('groupInput').value.trim();
+ if(!name)return alert('Andika jina la kikundi.');
+ const {error}=await sb.from('groups').update({name}).eq('id',currentGroup.id);
+ if(error)return alert('Imeshindikana: '+error.message);
+ currentGroup.name=name;document.getElementById('groupLabel').textContent=name;alert('Jina la kikundi limehifadhiwa mtandaoni.');
+};
+window.addEventListener('online',()=>{if(currentGroup)loadCloud().catch(e=>console.error(e))});
+checkSession().catch(e=>{authMsg(e.message,true);gate(false)});
+</script>
+
+</body></html>
